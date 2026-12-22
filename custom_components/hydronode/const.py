@@ -99,7 +99,7 @@ STALE_TIMEOUT_SECONDS = 2 * 60 * 60
 
 # --- Sensor type mapping ---------------------------------------------------------
 # type -> (device_class, native_unit_of_measurement, state_class)
-# Reference: HydroNode CLAUDE.md "Sensor-Typen" / docs/api/INTEGRATION_README.md §5
+# Reference: docs/api/INTEGRATION_README.md §5 in the backend
 SENSOR_TYPE_MAP: dict[
     str, tuple[SensorDeviceClass | None, str | None, SensorStateClass | None]
 ] = {
